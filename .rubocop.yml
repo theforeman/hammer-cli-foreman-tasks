@@ -4,6 +4,9 @@ inherit_gem:
   theforeman-rubocop:
     - default.yml
 
+AllCops:
+  TargetRubyVersion: 3.0
+
 Metrics:
   Enabled: false
 
